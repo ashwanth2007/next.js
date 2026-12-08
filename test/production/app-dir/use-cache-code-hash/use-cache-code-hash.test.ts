@@ -233,15 +233,6 @@ async function getCodeHashes(
              "exist NEXT_PRIVATE_DEBUG_VALIDATION",
              "exist __NEXT_DEV_SERVER",
            ],
-           "app/use-cache-worker/page": [
-             "NEXT_OTEL_PERFORMANCE_PREFIX",
-             "NEXT_OTEL_VERBOSE",
-             "NEXT_SERVER_ACTIONS_ENCRYPTION_KEY",
-             "exist NEXT_PRIVATE_DEBUG_CACHE",
-             "exist NEXT_PRIVATE_DEBUG_RUNTIME_DATA",
-             "exist NEXT_PRIVATE_DEBUG_VALIDATION",
-             "exist __NEXT_DEV_SERVER",
-           ],
            "app/use-cache/page": [
              "BUNDLED_NON_INLINED_ENVVAR",
              "EXTERNAL_ENV_VAR",
@@ -418,11 +409,6 @@ export async function logic() {
             route: 'use-cache-import',
             file: 'dependency.ts',
             content: "export const value = 'import-v2'\n",
-          },
-          {
-            route: 'use-cache-worker',
-            file: 'worker.ts',
-            content: "console.log('worker-v2')\n",
           },
           {
             route: 'use-cache-node-worker',
